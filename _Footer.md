@@ -1,12 +1,12 @@
-|Sl.no|Questions| Answers| objective\ Function\Constriants|
+|Sl.no|Questions| Answers| Objective\ Function\Constriants|
 |-----|---------|--------|--------------------------------|
 |1| Basically what kind of voices do you prefer| Animal voices| Objective|
-|2| What are the dimensions of the product| 2ft*2ft*2ft |Function|
-|3| Whether it Should be trawling,flying,Swimming| trawling| |
-|4| Specify the Average weight of the product|1300 (grams)|
-|5| What kind of material do you wish to be used|Material made up of light weight silicon or pvc|
+|2| What are the dimensions of the product| 2ft*2ft*2ft |Constriants|
+|3| Whether it Should be trawling,flying,Swimming| trawling| Objective|
+|4| Specify the Average weight of the product|1300 (grams)|Constriants|
+|5| What kind of material do you wish to be used|Material made up of light weight silicon or pvc|Objective|
 |6| Do you want the product to be portable |yes the product should be portable|Objective
-|7| What should be the mode of Working | 
+|7| What should be the mode of Working | Battery suppply|Objective|
 |8| Whether the product need to be worked on AC supply or DC supply |
 |9| if DC What is the Average battery backup Do you need
 |10| Mention the Quantity of Products need to be designed 
